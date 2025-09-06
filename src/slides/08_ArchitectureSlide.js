@@ -134,7 +134,28 @@ const ArchitectureSlide = () => (
         </DescriptionWrapper>
       </ContentBox>
     </FlexBox>
+    <SlideNumber />
   </Slide>
+);
+
+const SlideNumber = () => (
+  <div
+    style={{
+      position: 'absolute',
+      bottom: 18,
+      left: 0,
+      width: '100%',
+      textAlign: 'center',
+      fontSize: 18,
+      color: '#00fff7a0',
+      letterSpacing: 2,
+      fontFamily: 'Inter, sans-serif',
+      userSelect: 'none',
+      zIndex: 10,
+    }}
+  >
+    8
+  </div>
 );
 
 export default ArchitectureSlide;

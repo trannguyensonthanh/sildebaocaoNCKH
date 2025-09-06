@@ -118,7 +118,29 @@ const TitleSlide = () => (
         100% { opacity: 0.32; transform: scale(1.08); }
       }
     `}</style>
+    <SlideNumber />
   </Slide>
+);
+
+// Add slide number at the bottom
+const SlideNumber = () => (
+  <div
+    style={{
+      position: 'absolute',
+      bottom: 18,
+      left: 0,
+      width: '100%',
+      textAlign: 'center',
+      fontSize: 18,
+      color: '#00fff7a0',
+      letterSpacing: 2,
+      fontFamily: 'Inter, sans-serif',
+      userSelect: 'none',
+      zIndex: 10,
+    }}
+  >
+    1
+  </div>
 );
 
 export default TitleSlide;
