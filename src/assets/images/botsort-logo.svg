@@ -1,0 +1,15 @@
+
+<svg width="200" height="100" viewBox="0 0 200 100" xmlns="http://www.w3.org/2000/svg">
+    <style>
+        .botsort-text { font-family: Roboto Mono, monospace; font-size: 24px; font-weight: 700; }
+    </style>
+    <defs>
+        <rect id="box" width="40" height="40" rx="5" ry="5" stroke-width="3" />
+    </defs>
+    <use href="#box" x="10" y="10" stroke="#A0AEC0" fill-opacity="0.2" fill="#A0AEC0"/>
+    <use href="#box" x="50" y="10" stroke="#A0AEC0" fill-opacity="0.2" fill="#A0AEC0"/>
+    <use href="#box" x="90" y="10" stroke="#A0AEC0" fill-opacity="0.2" fill="#A0AEC0"/>
+    <use href="#box" x="130" y="10" stroke="#00FFFF" fill-opacity="0.3" fill="#00FFFF"/>
+    <path d="M 30 55 C 60 65, 100 65, 150 55" stroke="#00FFFF" stroke-width="2" fill="none" stroke-dasharray="5,5"/>
+    <text x="100" y="90" text-anchor="middle" class="botsort-text" fill="#FFFFFF">BoT-SORT</text>
+</svg>

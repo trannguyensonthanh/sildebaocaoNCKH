@@ -1,0 +1,11 @@
+
+<svg width="200" height="100" viewBox="0 0 200 100" xmlns="http://www.w3.org/2000/svg">
+    <style>
+        .openvino-text { font-family: Inter, sans-serif; font-size: 28px; font-weight: 700; }
+    </style>
+    <rect x="70" y="10" width="60" height="30" rx="5" ry="5" fill="#2D3748" stroke="#00FFFF" stroke-width="3"/>
+    <path d="M 40 60 Q 80 50, 100 25" stroke="#00FFFF" stroke-width="2" fill="none"/>
+    <path d="M 100 25 Q 120 0, 160 10" stroke="#00FFFF" stroke-width="2" fill="none"/>
+    <path d="M 160 60 Q 120 50, 100 25" stroke="#00FFFF" stroke-width="2" fill="none"/>
+    <text x="100" y="85" text-anchor="middle" class="openvino-text" fill="#FFFFFF">OpenVINO<tspan font-size="20" baseline-shift="super">™</tspan></text>
+</svg>

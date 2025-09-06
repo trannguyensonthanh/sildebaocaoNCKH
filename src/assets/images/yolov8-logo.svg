@@ -1,0 +1,16 @@
+
+<svg width="200" height="100" viewBox="0 0 200 100" xmlns="http://www.w3.org/2000/svg">
+    <style>
+        .yolo-text { font-family: Roboto Mono, monospace; font-size: 60px; font-weight: 700; }
+    </style>
+    <text x="5" y="70" class="yolo-text" fill="#FFFFFF">Y</text>
+    <text x="75" y="70" class="yolo-text" fill="#FFFFFF">L</text>
+    <g>
+        <circle cx="55" cy="45" r="25" stroke="#00FFFF" stroke-width="5" fill="none"/>
+        <circle cx="55" cy="45" r="5" fill="#00FFFF"/>
+    </g>
+    <g>
+        <circle cx="150" cy="45" r="25" stroke="#00FFFF" stroke-width="5" fill="none"/>
+        <circle cx="150" cy="45" r="5" fill="#00FFFF"/>
+    </g>
+</svg>
